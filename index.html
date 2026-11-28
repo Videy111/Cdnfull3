@@ -1,1637 +1,184 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>▶️TONTON FULL VIDIO</title>
-
-<!-- ==============================
-     FACEBOOK / OPEN GRAPH
-     ============================== -->
-
-<meta property="og:title" content="▶️TONTON FULL VIDIO">
-<meta property="og:description" content="▶️TONTON FULL VIDIO">
-<meta property="og:type" content="website">
-
-<meta property="og:image"
-      content="https://jpcdn.it/img/01331f1a38e959c48379a4a2b1524507.jpg">
-
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-
-<meta property="og:url"
-      content="https://sansgbl28-ship-it.github.io/ENAK-ENAK/">
-
-<!-- ==============================
-     TWITTER / X
-     ============================== -->
-
-<meta name="twitter:card"
-      content="summary_large_image">
-
-<meta name="twitter:title"
-      content="Kumpulan Vidio">
-
-<meta name="twitter:description"
-      content="Kumpulan Vidio">
-
-<meta name="twitter:image"
-      content="https://jpcdn.it/img/01331f1a38e959c48379a4a2b1524507.jpg">
-
-
-<!-- ==============================
-     POPUNDER
-     ============================== -->
-
-<script src="https://pl29581027.profitableratecpmnetwork.com/4d/cc/6c/4dcc6c0e5e64226e4cb432f2f8e2c09e.js"></script>
-
-
-<!-- ==============================
-     HISTATS
-     ============================== -->
-
-<script type="text/javascript">
-
-var _Hasync = _Hasync || [];
-
-_Hasync.push([
-    'Histats.start',
-    '1,5043491,4,0,0,0,00010000'
-]);
-
-_Hasync.push([
-    'Histats.fasi',
-    '1'
-]);
-
-_Hasync.push([
-    'Histats.track_hits',
-    ''
-]);
-
-(function() {
-
-    var hs = document.createElement('script');
-
-    hs.type = 'text/javascript';
-    hs.async = true;
-
-    hs.src = '//s10.histats.com/js15_as.js';
-
-    (
-        document.getElementsByTagName('head')[0] ||
-        document.getElementsByTagName('body')[0]
-    ).appendChild(hs);
-
-})();
-
-</script>
-
-<noscript>
-<a href="/" target="_blank">
-<img src="//sstatic1.histats.com/0.gif?5043491&101"
-     alt="free page hit counter"
-     border="0">
-</a>
-</noscript>
-
-
+<!-- INITIAL LANDING -->
 <style>
+  body.initial-locked > header,
+  body.initial-locked > main {
+    visibility: hidden;
+  }
 
-/* ==============================
-   GLOBAL
-   ============================== */
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #ffffff;
-    color: #111;
-}
-
-.container {
-    max-width: 600px;
-    margin: auto;
-    padding: 30px 20px 50px;
-    text-align: center;
-}
-
-
-/* ==============================
-   LOGO
-   ============================== */
-
-.profile {
-    width: 180px;
-    height: 180px;
-    border-radius: 50%;
-    object-fit: cover;
-    margin-bottom: 25px;
-}
-
-
-/* ==============================
-   JUDUL
-   ============================== */
-
-h1 {
-    font-size: 42px;
-    line-height: 1.15;
-    margin: 10px 0 45px;
-    font-weight: 800;
-}
-
-
-/* ==============================
-   VIDEO AREA
-   ============================== */
-
-.video-wrapper {
-
-    position: relative;
-
-    width: 100%;
-
-    margin: 0 auto 15px;
-
-    border-radius: 12px;
-
-    overflow: hidden;
-
-    background: #000;
-
-    display: none;
-}
-
-
-/* ==============================
-   VIDEO
-   ============================== */
-
-.video-player {
-
-    display: block;
-
-    width: 100%;
-
-    max-height: 500px;
-
-    margin: 0 auto;
-
-    background: #000;
-
-    transition:
-        filter 0.3s ease,
-        transform 0.3s ease;
-}
-
-
-/* ==============================
-   BLUR
-   ============================== */
-
-.video-player.blurred {
-
-    filter: blur(14px);
-
-    transform: scale(1.05);
-}
-
-
-/* ==============================
-   CONTINUE OVERLAY
-   ============================== */
-
-.continue-overlay {
-
-    position: absolute;
-
+  #initialLanding {
+    position: fixed;
     inset: 0;
-
-    display: none;
-
+    z-index: 999999;
+    display: flex;
     align-items: center;
-
     justify-content: center;
-
-    flex-direction: column;
-
     padding: 20px;
+    background:
+      radial-gradient(circle at 15% 0%, rgba(139,92,246,.25), transparent 35%),
+      radial-gradient(circle at 90% 10%, rgba(56,189,248,.20), transparent 35%),
+      linear-gradient(145deg,#070812,#101329,#070812);
+    font-family: Inter, system-ui, Arial, sans-serif;
+    color: #fff;
+  }
 
-    background: rgba(0,0,0,0.45);
-
-    z-index: 10;
-
+  #initialLanding .landing-card {
+    width: min(430px,100%);
+    padding: 30px 23px;
     text-align: center;
-}
+    border: 1px solid rgba(255,255,255,.13);
+    border-radius: 24px;
+    background: rgba(16,18,33,.96);
+    box-shadow: 0 25px 80px rgba(0,0,0,.55);
+  }
 
+  #initialLanding .landing-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 18px;
+    display: grid;
+    place-items: center;
+    border-radius: 19px;
+    font-size: 28px;
+    background: linear-gradient(135deg,#8b5cf6,#38bdf8);
+  }
 
-/* ==============================
-   TITLE
-   ============================== */
+  #initialLanding h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+  }
 
-.continue-title {
+  #initialLanding p {
+    color: #aeb4c9;
+    font-size: 14px;
+    line-height: 1.65;
+    margin-bottom: 22px;
+  }
 
-    color: white;
-
-    font-size: 25px;
-
+  #initialLanding .landing-button {
+    display: block;
+    width: 100%;
+    padding: 14px 18px;
+    border: 0;
+    border-radius: 13px;
+    color: #fff;
+    font-size: 14px;
     font-weight: 800;
-
-    margin-bottom: 10px;
-
-    text-shadow:
-        0 2px 5px rgba(0,0,0,0.7);
-}
-
-
-/* ==============================
-   TEXT
-   ============================== */
-
-.continue-text {
-
-    color: white;
-
-    font-size: 15px;
-
-    margin-bottom: 20px;
-
-    text-shadow:
-        0 2px 5px rgba(0,0,0,0.7);
-}
-
-
-/* ==============================
-   BUTTON
-   ============================== */
-
-.continue-button {
-
-    border: none;
-
-    background: #25d366;
-
-    color: white;
-
-    padding: 15px 28px;
-
-    border-radius: 10px;
-
-    font-size: 18px;
-
-    font-weight: 700;
-
-    cursor: pointer;
-
-    box-shadow:
-        0 4px 12px rgba(0,0,0,0.3);
-}
-
-.continue-button:hover {
-    opacity: 0.9;
-}
-
-.continue-button:active {
-    transform: scale(0.97);
-}
-
-
-/* ==============================
-   STATUS
-   ============================== */
-
-.status {
-
-    display: none;
-
-    margin-bottom: 25px;
-
-    font-size: 15px;
-
-    color: #666;
-}
-
-
-/* ==============================
-   VIDEO LIST
-   ============================== */
-
-.video-list {
-
-    display: flex;
-
-    flex-direction: column;
-
-    gap: 22px;
-}
-
-
-/* ==============================
-   VIDEO BUTTON
-   ============================== */
-
-.video-button {
-
-    display: flex;
-
-    align-items: center;
-
     text-decoration: none;
-
-    color: #28638f;
-
-    font-size: 27px;
-
-    font-weight: 500;
-
-    text-align: left;
-
+    background: linear-gradient(110deg,#8b5cf6,#6366f1,#38bdf8);
     cursor: pointer;
-}
+  }
 
-.video-button:hover {
-    opacity: 0.8;
-}
+  #initialLanding .landing-note {
+    margin-top: 13px;
+    color: #858ba2;
+    font-size: 11px;
+    line-height: 1.5;
+  }
 
+  #initialLanding .landing-step {
+    display: none;
+  }
 
-/* ==============================
-   PLAY ICON
-   ============================== */
-
-.play {
-
-    width: 62px;
-
-    height: 62px;
-
-    min-width: 62px;
-
-    background: #25d366;
-
-    border-radius: 50%;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    margin-right: 20px;
-}
-
-.play::before {
-
-    content: "";
-
-    margin-left: 5px;
-
-    border-top: 11px solid transparent;
-
-    border-bottom: 11px solid transparent;
-
-    border-left: 17px solid white;
-}
-
-
-/* ==============================
-   MOBILE
-   ============================== */
-
-@media (max-width: 500px) {
-
-    h1 {
-        font-size: 36px;
-    }
-
-    .video-button {
-        font-size: 23px;
-    }
-
-    .play {
-        width: 58px;
-        height: 58px;
-        min-width: 58px;
-    }
-
-    .continue-title {
-        font-size: 21px;
-    }
-
-    .continue-text {
-        font-size: 14px;
-    }
-
-    .continue-button {
-        font-size: 16px;
-        padding: 13px 22px;
-    }
-
-}
-
+  #initialLanding .landing-step.active {
+    display: block;
+  }
 </style>
 
-</head>
-
-
-<body>
-
-<div class="container">
-
-
-    <!-- ==============================
-         LOGO
-         ============================== -->
-
-    <img
-        src="https://jpcdn.it/img/454b36b3df56ffb661cfee399699eed0.jpg"
-        class="profile"
-        alt="Video Viral"
-    >
-
-
-    <!-- ==============================
-         TITLE
-         ============================== -->
-
-    <h1>
-        KUMPULAN VIDEO<br>
-        VIRAL
-    </h1>
-
-
-    <!-- ==============================
-         VIDEO
-         ============================== -->
-
-    <div
-        id="videoWrapper"
-        class="video-wrapper"
-    >
-
-        <video
-            id="videoPlayer"
-            class="video-player"
-            controls
-            playsinline
-            preload="metadata">
-        </video>
-
-
-        <!-- ==========================
-             CONTINUE OVERLAY
-             ========================== -->
-
-        <div
-            id="continueOverlay"
-            class="continue-overlay"
-        >
-
-            <div class="continue-title">
-                Video dijeda
-            </div>
-
-            <div class="continue-text">
-                Klik tombol di bawah untuk melanjutkan video
-            </div>
-
-            <button
-                id="continueButton"
-                class="continue-button"
-                type="button"
-            >
-                ▶️ Lanjutkan Video
-            </button>
-
-        </div>
-
-    </div>
-
-
-    <!-- ==============================
-         STATUS
-         ============================== -->
-
-    <div
-        id="status"
-        class="status">
-        Video sedang diputar...
-    </div>
-
-
-    <!-- ==============================
-         VIDEO LIST
-         ============================== -->
-
-    <div class="video-list">
-
-
-        <!-- VIDEO 01 -->
-
-        <div>
-
-            <a
-                href="#"
-                class="video-button"
-                onclick="playVideo(
-                    'https://cdn2.videy.co/UBX0ULqN1.mp4',
-                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
-                ); return false;"
-            >
-
-                <span class="play"></span>
-
-                Video Viral 01
-
-            </a>
-
-        </div>
-
-
-        <!-- VIDEO 02 -->
-
-        <div>
-
-            <a
-                href="#"
-                class="video-button"
-                onclick="playVideo(
-                    'https://cdn2.videy.co/D8A8MhNw1.mp4',
-                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
-                ); return false;"
-            >
-
-                <span class="play"></span>
-
-                Video Viral 02
-
-            </a>
-
-        </div>
-
-
-        <!-- VIDEO 03 -->
-
-        <div>
-
-            <a
-                href="#"
-                class="video-button"
-                onclick="playVideo(
-                    'https://cdn2.videy.co/GWKfLi201.mp4',
-                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
-                ); return false;"
-            >
-
-                <span class="play"></span>
-
-                Video Viral 03
-
-            </a>
-
-        </div>
-
-
-        <!-- VIDEO 04 -->
-
-        <div>
-
-            <a
-                href="#"
-                class="video-button"
-                onclick="playVideo(
-                    'https://cdn2.videy.co/2WCMgGqN1.mp4',
-                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
-                ); return false;"
-            >
-
-                <span class="play"></span>
-
-                Video Viral 04
-
-            </a>
-
-        </div>
-
-
-        <!-- VIDEO 05 -->
-
-        <div>
-
-            <a
-                href="#"
-                class="video-button"
-                onclick="playVideo(
-                    'https://cdn2.videy.co/2otnBByR1.mp4',
-                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
-                ); return false;"
-            >
-
-                <span class="play"></span>
-
-                Video Viral 05
-
-            </a>
-
-        </div>
-
-
-        <!-- VIDEO 06 -->
-
-        <div>
-
-            <a
-                href="#"
-                class="video-button"
-                onclick="playVideo(
-                    'https://cdn2.videy.co/ElveqLNc1.mp4',
-                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
-                ); return false;"
-            >
-
-                <span class="play"></span>
-
-                Video Viral 06
-
-            </a>
-
-        </div>
-
-
-    </div>
-
-</div>
-
-
 <script>
+(() => {
+  "use strict";
 
-/* ==================================================
-   VARIABLES
-   ================================================== */
+  const AD_URL =
+    "https://www.profitableratecpmnetwork.com/dzth71h9?key=0d1e630d97de4d34d79e6dd18d6a2fe8";
 
-let currentVideoUrl = null;
+  // Tampilkan landing setiap kali halaman dibuka.
+  document.body.classList.add("initial-locked");
 
-let currentDirectLink = null;
+  const landing = document.createElement("div");
+  landing.id = "initialLanding";
 
-let cycleActive = false;
+  landing.innerHTML = `
+    <div class="landing-card">
 
-let redirecting = false;
+      <div class="landing-step active" id="landingStepOne">
+        <div class="landing-icon">▶</div>
 
-let restoringFromDirectLink = false;
+        <h2>Selamat Datang!</h2>
 
+        <p>
+          Sebelum menikmati video, silakan buka iklan terlebih dahulu.
+          Setelah kembali ke halaman ini, kamu bisa melanjutkan ke video.
+        </p>
 
-/*
- * Jumlah waktu video yang benar-benar
- * sudah ditonton pada sesi saat ini.
- */
+        <button class="landing-button" id="landingAdButton">
+          Tonton Iklan Terlebih Dahulu ↗
+        </button>
 
-let watchedSeconds = 0;
+        <div class="landing-note">
+          Iklan akan terbuka di tab baru.
+        </div>
+      </div>
 
+      <div class="landing-step" id="landingStepTwo">
+        <div class="landing-icon">✓</div>
 
-/*
- * Posisi video terakhir yang dihitung.
- */
+        <h2>Sudah Kembali?</h2>
 
-let lastVideoTime = null;
+        <p>
+          Jika kamu sudah kembali dari halaman iklan,
+          tekan tombol di bawah untuk masuk ke halaman video.
+        </p>
 
+        <button class="landing-button" id="landingConfirmButton">
+          Saya Sudah Kembali — Lanjutkan
+        </button>
 
-/*
- * Apakah sedang menghitung waktu tontonan.
- */
+        <div class="landing-note">
+          Halaman video akan terbuka setelah kamu menekan tombol konfirmasi.
+        </div>
+      </div>
 
-let watchTimerActive = false;
+    </div>
+  `;
 
+  document.body.appendChild(landing);
 
-/*
- * Mencegah event timeupdate
- * memproses restore secara salah.
- */
+  const stepOne =
+    document.getElementById("landingStepOne");
 
-let restoringVideo = false;
+  const stepTwo =
+    document.getElementById("landingStepTwo");
 
+  document.getElementById("landingAdButton")
+    .addEventListener("click", () => {
 
-/* ==================================================
-   ELEMENTS
-   ================================================== */
+      // Buka iklan di tab baru.
+      window.open(AD_URL, "_blank", "noopener,noreferrer");
 
-const player =
-    document.getElementById("videoPlayer");
+      // Tampilkan tahap konfirmasi.
+      stepOne.classList.remove("active");
+      stepTwo.classList.add("active");
 
-const wrapper =
-    document.getElementById("videoWrapper");
+    });
 
-const status =
-    document.getElementById("status");
+  document.getElementById("landingConfirmButton")
+    .addEventListener("click", () => {
 
-const overlay =
-    document.getElementById("continueOverlay");
+      // Buka akses ke halaman video.
+      landing.remove();
+      document.body.classList.remove("initial-locked");
 
-const continueButton =
-    document.getElementById("continueButton");
+      // Pastikan halaman mulai dari bagian atas.
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
 
+    });
 
-/* ==================================================
-   STORAGE
-   ================================================== */
-
-const STORAGE_KEY =
-    "viral_video_state";
-
-
-/* ==================================================
-   STOP WATCH TIMER
-   ================================================== */
-
-function stopWatchTimer() {
-
-    watchTimerActive = false;
-
-    lastVideoTime = null;
-
-}
-
-
-/* ==================================================
-   START WATCH TIMER
-   ================================================== */
-
-function startWatchTimer() {
-
-    if (!cycleActive) {
-        return;
-    }
-
-    if (overlay.style.display === "flex") {
-        return;
-    }
-
-    if (player.paused) {
-        return;
-    }
-
-    watchTimerActive = true;
-
-    lastVideoTime =
-        player.currentTime;
-
-}
-
-
-/* ==================================================
-   SAVE VIDEO STATE
-   ================================================== */
-
-function saveVideoState() {
-
-    if (!currentVideoUrl) {
-        return;
-    }
-
-    const state = {
-
-        videoUrl:
-            currentVideoUrl,
-
-        directLink:
-            currentDirectLink,
-
-        time:
-            player.currentTime || 0,
-
-        cycleActive:
-            true
-
-    };
-
-    sessionStorage.setItem(
-        STORAGE_KEY,
-        JSON.stringify(state)
-    );
-
-}
-
-
-/* ==================================================
-   GET VIDEO STATE
-   ================================================== */
-
-function getVideoState() {
-
-    try {
-
-        const saved =
-            sessionStorage.getItem(
-                STORAGE_KEY
-            );
-
-        if (!saved) {
-            return null;
-        }
-
-        return JSON.parse(saved);
-
-    } catch (error) {
-
-        console.log(error);
-
-        return null;
-
-    }
-
-}
-
-
-/* ==================================================
-   RESET WATCH SESSION
-   ================================================== */
-
-function resetWatchSession() {
-
-    watchedSeconds = 0;
-
-    lastVideoTime = null;
-
-    watchTimerActive = false;
-
-}
-
-
-/* ==================================================
-   PLAY VIDEO BARU
-   ================================================== */
-
-function playVideo(
-    videoUrl,
-    directLink
-) {
-
-    stopWatchTimer();
-
-    sessionStorage.removeItem(
-        STORAGE_KEY
-    );
-
-    currentVideoUrl =
-        videoUrl;
-
-    currentDirectLink =
-        directLink;
-
-    cycleActive =
-        true;
-
-    redirecting =
-        false;
-
-    restoringFromDirectLink =
-        false;
-
-    restoringVideo =
-        false;
-
-
-    /*
-     * Video baru berarti
-     * timer kembali ke 0.
-     */
-
-    resetWatchSession();
-
-
-    /*
-     * Pastikan overlay hilang.
-     */
-
-    overlay.style.display =
-        "none";
-
-    player.classList.remove(
-        "blurred"
-    );
-
-
-    /*
-     * Masukkan video.
-     */
-
-    player.src =
-        videoUrl;
-
-    wrapper.style.display =
-        "block";
-
-    status.style.display =
-        "block";
-
-    status.innerHTML =
-        "Memuat video...";
-
-    player.load();
-
-
-    setTimeout(function() {
-
-        wrapper.scrollIntoView({
-            behavior: "smooth",
-            block: "center"
-        });
-
-    }, 100);
-
-
-    player.addEventListener(
-        "loadedmetadata",
-        function firstLoad() {
-
-            player.removeEventListener(
-                "loadedmetadata",
-                firstLoad
-            );
-
-            player.play()
-                .then(function() {
-
-                    status.innerHTML =
-                        "Video sedang diputar...";
-
-                    startWatchTimer();
-
-                })
-                .catch(function() {
-
-                    status.innerHTML =
-                        "Tekan ▶ pada video untuk mulai.";
-
-                });
-
-        }
-    );
-
-}
-
-
-/* ==================================================
-   TIMEUPDATE
-   ==================================================
-   
-   Bagian penting:
-   
-   Timer menggunakan currentTime video.
-   
-   Jadi yang dihitung hanya ketika
-   video benar-benar bergerak maju.
-   
-   Pause = tidak dihitung.
-   
-   Seek = tidak dihitung sebagai waktu
-   tontonan tambahan.
-   
-   ================================================== */
-
-player.addEventListener(
-    "timeupdate",
-    function() {
-
-        if (!watchTimerActive) {
-            return;
-        }
-
-        if (!cycleActive) {
-            return;
-        }
-
-        if (player.paused) {
-            return;
-        }
-
-        if (
-            overlay.style.display ===
-            "flex"
-        ) {
-            return;
-        }
-
-        if (restoringVideo) {
-            return;
-        }
-
-
-        const currentTime =
-            player.currentTime;
-
-
-        /*
-         * Jika belum mempunyai
-         * posisi sebelumnya.
-         */
-
-        if (lastVideoTime === null) {
-
-            lastVideoTime =
-                currentTime;
-
-            return;
-
-        }
-
-
-        const difference =
-            currentTime -
-            lastVideoTime;
-
-
-        /*
-         * Normal playback biasanya
-         * bergerak sedikit demi sedikit.
-         *
-         * Jika selisih terlalu besar,
-         * kemungkinan user melakukan SEEK.
-         *
-         * Dalam kondisi tersebut,
-         * selisih tidak dimasukkan ke
-         * watchedSeconds.
-         */
-
-        if (
-            difference > 0 &&
-            difference < 1
-        ) {
-
-            watchedSeconds +=
-                difference;
-
-        }
-
-
-        lastVideoTime =
-            currentTime;
-
-
-        /*
-         * Sudah mencapai 20 detik
-         * actual playback.
-         */
-
-        if (
-            watchedSeconds >= 20
-        ) {
-
-            stopWatchTimer();
-
-            showContinueOverlay();
-
-        }
-
-    }
-);
-
-
-/* ==================================================
-   SHOW CONTINUE OVERLAY
-   ================================================== */
-
-function showContinueOverlay() {
-
-    stopWatchTimer();
-
-    if (!currentVideoUrl) {
-        return;
-    }
-
-
-    /*
-     * Simpan posisi video.
-     */
-
-    saveVideoState();
-
-
-    /*
-     * Pause video.
-     */
-
-    player.pause();
-
-
-    /*
-     * Blur video.
-     */
-
-    player.classList.add(
-        "blurred"
-    );
-
-
-    /*
-     * Tampilkan overlay.
-     */
-
-    overlay.style.display =
-        "flex";
-
-
-    status.innerHTML =
-        "Video dijeda pada " +
-        player.currentTime.toFixed(1) +
-        " detik.";
-
-}
-
-
-/* ==================================================
-   BUTTON LANJUTKAN
-   ================================================== */
-
-continueButton.addEventListener(
-    "click",
-    function() {
-
-        if (redirecting) {
-            return;
-        }
-
-        if (!currentVideoUrl) {
-            return;
-        }
-
-        if (!currentDirectLink) {
-            return;
-        }
-
-
-        redirecting =
-            true;
-
-
-        /*
-         * Simpan posisi terbaru.
-         */
-
-        saveVideoState();
-
-
-        /*
-         * Tambahkan flag bahwa
-         * video harus dilanjutkan
-         * ketika user kembali.
-         */
-
-        const state =
-            getVideoState();
-
-        if (state) {
-
-            state.resumeAfterReturn =
-                true;
-
-            sessionStorage.setItem(
-                STORAGE_KEY,
-                JSON.stringify(state)
-            );
-
-        }
-
-
-        /*
-         * Buka Direct Link.
-         */
-
-        window.location.href =
-            currentDirectLink;
-
-    }
-);
-
-
-/* ==================================================
-   RESTORE VIDEO
-   ================================================== */
-
-function restoreAfterReturn() {
-
-    const state =
-        getVideoState();
-
-    if (!state) {
-        return;
-    }
-
-    if (!state.videoUrl) {
-        return;
-    }
-
-    if (
-        state.resumeAfterReturn !==
-        true
-    ) {
-        return;
-    }
-
-
-    restoringFromDirectLink =
-        true;
-
-    restoringVideo =
-        true;
-
-
-    currentVideoUrl =
-        state.videoUrl;
-
-    currentDirectLink =
-        state.directLink;
-
-    cycleActive =
-        true;
-
-    redirecting =
-        false;
-
-
-    /*
-     * Reset timer untuk
-     * sesi setelah kembali.
-     */
-
-    resetWatchSession();
-
-
-    /*
-     * Pastikan overlay hilang.
-     */
-
-    overlay.style.display =
-        "none";
-
-    player.classList.remove(
-        "blurred"
-    );
-
-
-    wrapper.style.display =
-        "block";
-
-    status.style.display =
-        "block";
-
-    status.innerHTML =
-        "Mengembalikan video...";
-
-
-    /*
-     * Load video.
-     */
-
-    player.src =
-        state.videoUrl;
-
-    player.load();
-
-
-    player.addEventListener(
-        "loadedmetadata",
-        function restoredVideo() {
-
-            player.removeEventListener(
-                "loadedmetadata",
-                restoredVideo
-            );
-
-
-            let savedTime =
-                parseFloat(
-                    state.time || 0
-                );
-
-
-            /*
-             * Pastikan savedTime valid.
-             */
-
-            if (
-                !isFinite(savedTime) ||
-                savedTime < 0
-            ) {
-
-                savedTime = 0;
-
-            }
-
-
-            /*
-             * Jangan melebihi durasi.
-             */
-
-            if (
-                isFinite(player.duration) &&
-                savedTime >= player.duration
-            ) {
-
-                savedTime =
-                    0;
-
-            }
-
-
-            try {
-
-                player.currentTime =
-                    savedTime;
-
-            } catch(error) {
-
-                console.log(error);
-
-            }
-
-
-            /*
-             * Overlay harus hilang.
-             */
-
-            overlay.style.display =
-                "none";
-
-            player.classList.remove(
-                "blurred"
-            );
-
-
-            /*
-             * Selesai restore.
-             */
-
-            restoringVideo =
-                false;
-
-
-            player.play()
-                .then(function() {
-
-                    status.innerHTML =
-                        "Video sedang diputar dari " +
-                        savedTime.toFixed(1) +
-                        " detik.";
-
-
-                    /*
-                     * Mulai 20 detik baru
-                     * setelah kembali.
-                     */
-
-                    watchedSeconds =
-                        0;
-
-                    lastVideoTime =
-                        player.currentTime;
-
-                    watchTimerActive =
-                        true;
-
-                    restoringFromDirectLink =
-                        false;
-
-
-                    /*
-                     * Hapus flag resume supaya
-                     * refresh biasa tidak dianggap
-                     * sebagai kembali dari Direct Link.
-                     */
-
-                    const updatedState =
-                        getVideoState();
-
-                    if (updatedState) {
-
-                        updatedState.resumeAfterReturn =
-                            false;
-
-                        sessionStorage.setItem(
-                            STORAGE_KEY,
-                            JSON.stringify(updatedState)
-                        );
-
-                    }
-
-                })
-                .catch(function() {
-
-                    status.innerHTML =
-                        "Tekan ▶ untuk melanjutkan video.";
-
-                    restoringFromDirectLink =
-                        false;
-
-                });
-
-        }
-    );
-
-}
-
-
-/* ==================================================
-   PLAY EVENT
-   ================================================== */
-
-player.addEventListener(
-    "play",
-    function() {
-
-        /*
-         * Kalau overlay sedang terbuka,
-         * jangan mulai timer.
-         */
-
-        if (
-            overlay.style.display ===
-            "flex"
-        ) {
-
-            return;
-
-        }
-
-
-        /*
-         * Saat restore, timer
-         * ditangani oleh fungsi restore.
-         */
-
-        if (
-            restoringFromDirectLink ||
-            restoringVideo
-        ) {
-
-            return;
-
-        }
-
-
-        /*
-         * Lanjutkan timer yang sudah ada.
-         *
-         * watchedSeconds TIDAK direset.
-         */
-
-        startWatchTimer();
-
-    }
-);
-
-
-/* ==================================================
-   PAUSE EVENT
-   ================================================== */
-
-player.addEventListener(
-    "pause",
-    function() {
-
-        /*
-         * Pause tidak mereset
-         * watchedSeconds.
-         */
-
-        stopWatchTimer();
-
-    }
-);
-
-
-/* ==================================================
-   SEEKED EVENT
-   ==================================================
-   
-   Kalau user melakukan seek,
-   posisi terakhir diperbarui supaya
-   loncatan waktunya tidak dihitung
-   sebagai waktu menonton.
-   
-   ================================================== */
-
-player.addEventListener(
-    "seeked",
-    function() {
-
-        if (
-            !player.paused &&
-            overlay.style.display !== "flex"
-        ) {
-
-            lastVideoTime =
-                player.currentTime;
-
-        }
-
-    }
-);
-
-
-/* ==================================================
-   SIMPAN POSISI SAAT MENINGGALKAN HALAMAN
-   ================================================== */
-
-document.addEventListener(
-    "visibilitychange",
-    function() {
-
-        if (
-            document.visibilityState ===
-            "hidden"
-        ) {
-
-            if (
-                currentVideoUrl &&
-                !redirecting
-            ) {
-
-                saveVideoState();
-
-            }
-
-        }
-
-    }
-);
-
-
-/* ==================================================
-   PAGE SHOW
-   ================================================== */
-
-window.addEventListener(
-    "pageshow",
-    function() {
-
-        setTimeout(function() {
-
-            const state =
-                getVideoState();
-
-            /*
-             * Hanya restore apabila memang
-             * sebelumnya user menekan tombol
-             * Lanjutkan Video dan pergi ke
-             * Direct Link.
-             */
-
-            if (
-                state &&
-                state.resumeAfterReturn === true
-            ) {
-
-                restoreAfterReturn();
-
-            }
-
-        }, 300);
-
-    }
-);
-
-
-/* ==================================================
-   VIDEO SELESAI
-   ================================================== */
-
-player.addEventListener(
-    "ended",
-    function() {
-
-        stopWatchTimer();
-
-        cycleActive =
-            false;
-
-        watchedSeconds =
-            0;
-
-        sessionStorage.removeItem(
-            STORAGE_KEY
-        );
-
-        overlay.style.display =
-            "none";
-
-        player.classList.remove(
-            "blurred"
-        );
-
-        status.innerHTML =
-            "Video selesai.";
-
-    }
-);
-
+})();
 </script>
-
+<!-- END INITIAL LANDING -->
 </body>
 </html>
